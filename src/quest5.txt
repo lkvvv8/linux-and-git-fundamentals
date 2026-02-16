@@ -1,0 +1,4 @@
+cd src/door_management_files/door_configuration
+nano door_1.conf
+changed STATUS from CLOSED to OPEN
+saved file with ctrl+o and exited with ctrl+x
